@@ -46,6 +46,7 @@ A curated selection of highlighted open-source projects:
 
 | Project | Description | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
+| [**gemini-assistant**](https://github.com/joutvhu/gemini-assistant) | Browser-free CLI & MCP server for Google Gemini Web with multi-turn chat, thinking levels, deep research, image/music/video generation, 2x upscaling, and watermark removal. | `TypeScript` `Node.js` `MCP` `CLI` `npm` | ![Stars](https://img.shields.io/github/stars/joutvhu/gemini-assistant?style=flat-square) |
 | [**mapigate**](https://github.com/joutvhu/mapigate) | Ultra-lightweight AI model gateway & token optimizer for AI coding assistants with smart routing, token compression, and multi-provider support. | `TypeScript` `Node.js` `AI Gateway` `CLI` | ![Stars](https://img.shields.io/github/stars/joutvhu/mapigate?style=flat-square) |
 | [**java-decompiler**](https://github.com/joutvhu/java-decompiler) | Universal & token-efficient Java bytecode decompiler, resource inspector, and MCP server for AI agents. | `Java` `MCP` `Bytecode` `CLI` `npm` | ![Stars](https://img.shields.io/github/stars/joutvhu/java-decompiler?style=flat-square) |
 | [**search-code-mcp**](https://github.com/joutvhu/search-code-mcp) | Unified high-performance MCP server combining `ripgrep` speed with `ast-grep` structural AST pattern matching and refactoring. | `TypeScript` `MCP` `ripgrep` `ast-grep` | ![Stars](https://img.shields.io/github/stars/joutvhu/search-code-mcp?style=flat-square) |
@@ -60,6 +61,14 @@ A curated selection of highlighted open-source projects:
 <details>
   <summary><b>🤖 Model Context Protocol (MCP) & AI Infrastructure</b></summary>
   <br>
+
+- [**gemini-assistant**](https://github.com/joutvhu/gemini-assistant) — Browser-free TypeScript CLI and Model Context Protocol (MCP) server for Google Gemini Web. Supports multi-turn chat, reasoning modes & thinking levels, deep research, session management, and image/music/video generation with 2x upscaling and automatic PNG watermark removal.  
+  ![Stars](https://img.shields.io/github/stars/joutvhu/gemini-assistant?style=flat-square)
+  ![Forks](https://img.shields.io/github/forks/joutvhu/gemini-assistant?style=flat-square)
+  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
+  ![Node.js](https://img.shields.io/badge/node.js-%236DA55F.svg?style=flat-square&logo=node.js&logoColor=white)
+  ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white)
+  ![MCP](https://img.shields.io/badge/MCP-server-%23000000?style=flat-square&logo=anthropic&logoColor=white)
 
 - [**mapigate**](https://github.com/joutvhu/mapigate) — Ultra-lightweight AI model gateway and token optimizer for AI coding assistants (Claude Code, Cursor, Cline, Codex, Copilot, Kiro). Local API gateway supporting 151+ providers with RTK token compression, smart combos & failover, multi-account rotation, and local MITM interceptor.  
   ![Stars](https://img.shields.io/github/stars/joutvhu/mapigate?style=flat-square)
@@ -235,11 +244,6 @@ A curated selection of highlighted open-source projects:
   ![Stars](https://img.shields.io/github/stars/joutvhu/fixed-width-parser?style=flat-square)
   ![Forks](https://img.shields.io/github/forks/joutvhu/fixed-width-parser?style=flat-square)
   ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-
-- [**spring-hazelcast-distributed-lock**](https://github.com/joutvhu/spring-hazelcast-distributed-lock) — Production-ready distributed locking mechanism built on Hazelcast for high-concurrency Spring Boot microservices.  
-  ![Stars](https://img.shields.io/github/stars/joutvhu/spring-hazelcast-distributed-lock?style=flat-square)
-  ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-  ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
 
 - [**expansy**](https://github.com/joutvhu/expansy) — An extensible expression parsing engine allowing developers to define dynamic syntax elements and business rule analyzers.  
   ![Stars](https://img.shields.io/github/stars/joutvhu/expansy?style=flat-square)

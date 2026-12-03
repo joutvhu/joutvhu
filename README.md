@@ -47,6 +47,8 @@ A curated selection of highlighted open-source projects:
 | Project | Description | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | [**gemini-assistant**](https://github.com/joutvhu/gemini-assistant) | Browser-free CLI & MCP server for Google Gemini Web with multi-turn chat, thinking levels, deep research, image/music/video generation, 2x upscaling, and watermark removal. | `TypeScript` `Node.js` `MCP` `CLI` `npm` | ![Stars](https://img.shields.io/github/stars/joutvhu/gemini-assistant?style=flat-square) |
+| [**notebook-assistant**](https://github.com/joutvhu/notebook-assistant) | Browser-free CLI & MCP server for Google Gemini Notebook (NotebookLM) with source management, citation-backed Q&A, deep research, Studio artifacts, and notes. | `TypeScript` `Node.js` `MCP` `CLI` `npm` | ![Stars](https://img.shields.io/github/stars/joutvhu/notebook-assistant?style=flat-square) |
+| [**muse-assistant**](https://github.com/joutvhu/muse-assistant) | Browser-free CLI & MCP server for Meta Muse (muse.ai) via Noise-XX WebSocket gateway with multi-thread chat, feed, goals, ideas, approvals, and media downloads. | `TypeScript` `Node.js` `MCP` `CLI` `npm` | ![Stars](https://img.shields.io/github/stars/joutvhu/muse-assistant?style=flat-square) |
 | [**mapigate**](https://github.com/joutvhu/mapigate) | Ultra-lightweight AI model gateway & token optimizer for AI coding assistants with smart routing, token compression, and multi-provider support. | `TypeScript` `Node.js` `AI Gateway` `CLI` | ![Stars](https://img.shields.io/github/stars/joutvhu/mapigate?style=flat-square) |
 | [**java-decompiler**](https://github.com/joutvhu/java-decompiler) | Universal & token-efficient Java bytecode decompiler, resource inspector, and MCP server for AI agents. | `Java` `MCP` `Bytecode` `CLI` `npm` | ![Stars](https://img.shields.io/github/stars/joutvhu/java-decompiler?style=flat-square) |
 | [**search-code-mcp**](https://github.com/joutvhu/search-code-mcp) | Unified high-performance MCP server combining `ripgrep` speed with `ast-grep` structural AST pattern matching and refactoring. | `TypeScript` `MCP` `ripgrep` `ast-grep` | ![Stars](https://img.shields.io/github/stars/joutvhu/search-code-mcp?style=flat-square) |
@@ -65,6 +67,22 @@ A curated selection of highlighted open-source projects:
 - [**gemini-assistant**](https://github.com/joutvhu/gemini-assistant) — Browser-free TypeScript CLI and Model Context Protocol (MCP) server for Google Gemini Web. Supports multi-turn chat, reasoning modes & thinking levels, deep research, session management, and image/music/video generation with 2x upscaling and automatic PNG watermark removal.  
   ![Stars](https://img.shields.io/github/stars/joutvhu/gemini-assistant?style=flat-square)
   ![Forks](https://img.shields.io/github/forks/joutvhu/gemini-assistant?style=flat-square)
+  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
+  ![Node.js](https://img.shields.io/badge/node.js-%236DA55F.svg?style=flat-square&logo=node.js&logoColor=white)
+  ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white)
+  ![MCP](https://img.shields.io/badge/MCP-server-%23000000?style=flat-square&logo=anthropic&logoColor=white)
+
+- [**notebook-assistant**](https://github.com/joutvhu/notebook-assistant) — Browser-free TypeScript CLI and Model Context Protocol (MCP) server for Google Gemini Notebook (NotebookLM). Supports managing notebooks and multi-format sources, citation-backed grounded Q&A, Fast/Deep Research, Studio artifacts (audio, video, slides, reports, quizzes, mind maps), and notes.  
+  ![Stars](https://img.shields.io/github/stars/joutvhu/notebook-assistant?style=flat-square)
+  ![Forks](https://img.shields.io/github/forks/joutvhu/notebook-assistant?style=flat-square)
+  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
+  ![Node.js](https://img.shields.io/badge/node.js-%236DA55F.svg?style=flat-square&logo=node.js&logoColor=white)
+  ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white)
+  ![MCP](https://img.shields.io/badge/MCP-server-%23000000?style=flat-square&logo=anthropic&logoColor=white)
+
+- [**muse-assistant**](https://github.com/joutvhu/muse-assistant) — Browser-free TypeScript CLI and Model Context Protocol (MCP) server for Meta Muse (`muse.ai`) over a Noise-XX WebSocket gateway. Supports multi-thread chat, personalized feed, goals, idea cards, permission approvals, VM wake control, and automatic media downloads.  
+  ![Stars](https://img.shields.io/github/stars/joutvhu/muse-assistant?style=flat-square)
+  ![Forks](https://img.shields.io/github/forks/joutvhu/muse-assistant?style=flat-square)
   ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
   ![Node.js](https://img.shields.io/badge/node.js-%236DA55F.svg?style=flat-square&logo=node.js&logoColor=white)
   ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white)
